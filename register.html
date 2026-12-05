@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Create your SkillFort learning account.">
+    <title>Create account | SkillFort Institute</title>
+    <link rel="icon" type="image/png" href="external/images/SkillfortAppLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="external/css/auth.css">
+    <script src="auth.js" defer></script>
+</head>
+
+<body class="auth-page">
+    <main class="auth-shell auth-shell-register">
+        <aside class="auth-story" aria-label="SkillFort learning">
+            <a class="auth-brand" href="index.html" aria-label="SkillFort home">
+                <img src="external/images/skillfortpngR.png" alt="SkillFort Institute">
+            </a>
+            <div class="auth-story-copy">
+                <span class="auth-kicker">START BUILDING YOUR FUTURE</span>
+                <h1>Turn ambition<br><span>into a skill.</span></h1>
+                <p>Join a community learning by doing, building real projects, and moving careers forward.</p>
+            </div>
+            <figure class="auth-success">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=640&amp;q=80"
+                    srcset="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=320&amp;q=80 320w, https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=960&amp;q=80 960w"
+                    sizes="(max-width: 850px) 100vw, (max-width: 1200px) 36vw, 330px"
+                    alt="Students studying and sharing ideas" loading="lazy" decoding="async">
+                <figcaption><span>YOUR JOURNEY STARTS HERE</span><strong>Learn with purpose. Grow with confidence.</strong></figcaption>
+            </figure>
+            <p class="auth-story-foot">Practical skills. Real projects. Career support.</p>
+        </aside>
+
+        <section class="auth-panel" aria-labelledby="auth-title">
+            <div class="auth-panel-inner">
+                <div class="auth-heading">
+                    <span class="auth-kicker">WELCOME TO SKILLFORT</span>
+                    <h2 id="auth-title">Create your account</h2>
+                    <p>Start your learning journey with us.</p>
+                </div>
+
+                <button class="auth-google" type="button" data-google-signin>
+                    <svg viewBox="0 0 48 48" aria-hidden="true">
+                        <path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.9-3.6 6.1-8.8 6.1-15z"/>
+                        <path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.5-4.8l-6.6-5.1c-1.8 1.2-4.1 2-6.9 2-5.3 0-9.8-3.6-11.4-8.4H5.8v5.3A20 20 0 0 0 24 44z"/>
+                        <path fill="#FBBC05" d="M12.6 27.7a12 12 0 0 1 0-7.4V15H5.8a20 20 0 0 0 0 18z"/>
+                        <path fill="#EA4335" d="M24 11.9c3 0 5.7 1 7.8 3.1l5.8-5.8A19.4 19.4 0 0 0 24 4 20 20 0 0 0 5.8 15l6.8 5.3c1.6-4.8 6.1-8.4 11.4-8.4z"/>
+                    </svg>
+                    <span>Sign up with Google</span>
+                </button>
+
+                <div class="auth-divider"><span>or sign up with email</span></div>
+
+                <form class="auth-form" data-auth-form="register">
+                    <label class="auth-field">
+                        Full name
+                        <input name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+                    </label>
+                    <label class="auth-field">
+                        Email address
+                        <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                    </label>
+                    <label class="auth-field">
+                        Mobile number
+                        <input name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit mobile number" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Enter a 10-digit mobile number" required>
+                    </label>
+                    <label class="auth-field">
+                        Password
+                        <span class="auth-password-wrap">
+                            <input name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required>
+                            <button class="auth-password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button>
+                        </span>
+                    </label>
+                    <label class="auth-field">
+                        Confirm password
+                        <span class="auth-password-wrap">
+                            <input name="confirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter your password" minlength="8" required>
+                            <button class="auth-password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button>
+                        </span>
+                    </label>
+                    <label class="auth-checkbox auth-terms">
+                        <input type="checkbox" name="terms" required>
+                        <span>I agree to be contacted by SkillFort about my account.</span>
+                    </label>
+                    <button class="auth-submit" type="submit">Create account <span aria-hidden="true">→</span></button>
+                </form>
+
+                <p class="auth-message" data-auth-message role="status" aria-live="polite"></p>
+                <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+                <a class="auth-back" href="index.html">← Back to SkillFort</a>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
