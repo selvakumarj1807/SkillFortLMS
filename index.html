@@ -268,8 +268,8 @@
         </section>
 
         <section class="final">
-            <div class="fc" style="left:6%;top:18%">Free Learning</div>
-            <div class="fc" style="right:8%;bottom:16%;animation-delay:-3s">Live Demo</div>
+            <div class="fc" style="left:15%;top:10%">Free Learning</div>
+            <div class="fc" style="right:15%;bottom:6%;animation-delay:-3s">Live Demo</div>
             <div class="wrap">
                 <h2>Not Ready to Join Yet?<br>Start Learning for Free.</h2>
                 <p>Take your first step towards a successful technology career with SkillFort.</p>
@@ -624,6 +624,7 @@
             }
 
             const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const supportsPointerTilt = matchMedia('(hover: hover) and (pointer: fine)').matches;
             let current = 0, frame = 0, pointerX = 0, pointerY = 0;
             function journeyTop() {
                 return journey.getBoundingClientRect().top + scrollY;
@@ -708,12 +709,14 @@
                 if (section.dataset.whyView === 'road') requestJourneyFrame();
             }, {passive: true});
             window.addEventListener('resize', requestJourneyFrame, {passive: true});
-            stage.addEventListener('pointermove', event => {
-                const bounds = stage.getBoundingClientRect();
-                pointerX = (event.clientX - bounds.left) / bounds.width - .5;
-                pointerY = (event.clientY - bounds.top) / bounds.height - .5;
-                if (!reducedMotion && section.dataset.whyView === 'road') requestJourneyFrame();
-            }, {passive: true});
+            if (supportsPointerTilt) {
+                stage.addEventListener('pointermove', event => {
+                    const bounds = stage.getBoundingClientRect();
+                    pointerX = (event.clientX - bounds.left) / bounds.width - .5;
+                    pointerY = (event.clientY - bounds.top) / bounds.height - .5;
+                    if (!reducedMotion && section.dataset.whyView === 'road') requestJourneyFrame();
+                }, {passive: true});
+            }
 
             setView(reducedMotion ? 'list' : 'road', false);
         })();
