@@ -2134,6 +2134,82 @@ nav {
     border-radius: 6px 6px 0 0
 }
 
+.learning-support {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 48px auto 0;
+    max-width: 1080px;
+    text-align: left
+}
+
+.learning-support-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid rgba(255, 255, 255, .13);
+    border-radius: 20px;
+    background: linear-gradient(145deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, .035));
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .16);
+    transition: transform .2s ease, border-color .2s ease, background .2s ease
+}
+
+.learning-support-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 154, 0, .55);
+    background: linear-gradient(145deg, rgba(255, 154, 0, .14), rgba(255, 255, 255, .045))
+}
+
+.learning-support-icon {
+    display: grid;
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    place-items: center;
+    border: 1px solid rgba(255, 154, 0, .3);
+    border-radius: 16px;
+    background: rgba(255, 154, 0, .13);
+    color: #ffb84d
+}
+
+.learning-support-icon svg {
+    width: 27px;
+    height: 27px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round
+}
+
+.learning-support-copy {
+    min-width: 0
+}
+
+.learning-support-kicker {
+    display: block;
+    margin: 1px 0 7px;
+    color: #ffbd66;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    line-height: 1.4;
+    text-transform: uppercase
+}
+
+.learning-support-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.12rem
+}
+
+.learning-support-card p {
+    margin: 0;
+    color: #cfcbea;
+    font-size: .84rem;
+    line-height: 1.65
+}
+
 .fl {
     position: absolute;
     padding: 10px 14px;
@@ -2160,6 +2236,17 @@ nav {
     border: 1px solid rgba(255, 255, 255, .25);
     border-radius: 99px;
     font-size: .9rem
+}
+
+@media(max-width:900px) {
+    .learning-support {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 720px
+    }
+
+    .learning-support-card:last-child {
+        grid-column: 1 / -1
+    }
 }
 
 @media(max-width:600px) {
@@ -2216,6 +2303,18 @@ nav {
     .feat span {
         padding: 7px 12px;
         font-size: .8rem
+    }
+
+    .learning-support {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 32px
+    }
+
+    .learning-support-card,
+    .learning-support-card:last-child {
+        grid-column: auto;
+        padding: 20px
     }
 }
 
