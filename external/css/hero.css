@@ -193,6 +193,63 @@ header .logo-crop img {
     text-shadow: 0 4px 34px rgba(2, 6, 16, .55);
 }
 
+.sf-copy--intro .sf-h.sf-h--quote {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    font-family: Montserrat, 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(36px, 4.9vw, 72px);
+    font-style: italic;
+    font-weight: 900;
+    letter-spacing: -.045em;
+    /*line-height: .96;*/
+    white-space: nowrap;
+}
+
+.sf-copy--intro .sf-quote-lead {
+    color: #fff;
+}
+
+.sf-copy--intro .sf-quote-highlight {
+    position: relative;
+    display: inline-block;
+    width: max-content;
+    height: 1.08em;
+    max-width: none;
+    margin-left: -.035em;
+    font-size: 2.2em;
+    font-style: italic;
+    font-weight: 900;
+    /*letter-spacing: -.055em;
+    line-height: .9;*/
+    white-space: nowrap;
+    background: linear-gradient(110deg, #ffae00 0%, #ff9200 58%, #ff7900 100%);
+    background-clip: text;
+    color: transparent;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+    transform: scaleX(.765);
+    transform-origin: left center;
+}
+
+.sf-copy--intro .sf-quote-highlight::after {
+    /*position: absolute;*/
+    top: .08em;
+    right: -.23em;
+    width: .25em;
+    height: .3em;
+    background:
+        linear-gradient(#ffb347, #ffb347) 8% 44% / 2px 46% no-repeat,
+        linear-gradient(#ffb347, #ffb347) 50% 8% / 2px 42% no-repeat,
+        linear-gradient(#ffb347, #ffb347) 92% 26% / 2px 42% no-repeat;
+    content: "";
+    transform: rotate(23deg);
+}
+
 .sf-h--display {
     text-transform: uppercase;
     letter-spacing: .005em;
@@ -1140,6 +1197,7 @@ header .logo-crop img {
     .sf-person--1 { left: 2%; }
     .sf-copy--intro { width: 38%; }
     .sf-copy--intro .sf-h { font-size: clamp(30px, 3.6vw, 44px); }
+    .sf-copy--intro .sf-h.sf-h--quote { font-size: clamp(34px, 4.8vw, 56px); }
     .sf-copy--intro, .sf-copy--learn, .sf-copy--office { top: 134px; }
     .sf-copy--final { top: 126px; }
     .sf-final-visual { right: clamp(40px, 6vw, 84px); }
@@ -1153,9 +1211,10 @@ header .logo-crop img {
 
     .sf-copy--intro { top: 104px; width: 86%; }
     .sf-copy--intro .sf-h { font-size: clamp(30px, 4.8vw, 46px); }
+    .sf-copy--intro .sf-h.sf-h--quote { font-size: clamp(56px, 10.8vw, 82px); }
     .sf-copy--intro p { max-width: 40em; }
 
-    .sf-people { left: 0; right: 0; top: 38%; bottom: 12%; width: auto; }
+    .sf-people { left: 0; right: 0; top: 52%; bottom: 8%; width: auto; }
     .sf-person { width: clamp(112px, 14.5vw, 156px); }
     .sf-person--1 { left: 3%; top: 20%; }
     .sf-person--2 { left: 21%; top: 2%; }
@@ -1214,9 +1273,10 @@ header .logo-crop img {
 
     .sf-copy--intro { left: var(--sf-pad); right: var(--sf-pad); top: 84px; width: auto; }
     .sf-copy--intro .sf-h { margin-top: 12px; font-size: clamp(27px, 8.2vw, 38px); }
+    .sf-copy--intro .sf-h.sf-h--quote { font-size: clamp(36px, 11.4vw, 48px); }
     .sf-copy--intro p { margin-top: 10px; font-size: .84rem; line-height: 1.58; }
 
-    .sf-people { left: 0; right: 0; top: 39%; bottom: 12%; width: auto; }
+    .sf-people { left: 0; right: 0; top: 50%; bottom: 8%; width: auto; }
     .sf-person { width: clamp(88px, 24.5vw, 118px); }
     .sf-person--1 { left: 5%; top: 0%; }
     .sf-person--2 { left: 36%; top: 9%; }
@@ -1290,6 +1350,16 @@ header .logo-crop img {
     .sf-rail { display: none !important; }
 }
 
+@media (max-width: 639px) and (max-height: 700px) {
+    /*.sf-copy--intro p { display: none; }*/
+    .sf-people { top: 54%; bottom: 3%; }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) and (max-height: 700px) {
+    .sf-copy--intro p { display: none; }
+    .sf-people { top: 60%; bottom: 0; }
+}
+
 /* very small phones */
 @media (max-width: 380px) {
     .sf-copy--intro { top: 78px; }
@@ -1319,6 +1389,7 @@ header .logo-crop img {
     .sf-copy { top: 68px !important; }
     .sf-copy .sf-kicker { display: none; }
     .sf-copy .sf-h { margin-top: 0; font-size: clamp(19px, 5.2vh, 30px) !important; }
+    .sf-copy--intro .sf-h.sf-h--quote { font-size: clamp(20px, 4.5vh, 34px) !important; }
     .sf-copy p { display: none; }
 
     .sf-copy--intro { left: var(--sf-pad); right: auto; width: 46%; }
