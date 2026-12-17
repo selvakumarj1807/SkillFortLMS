@@ -12,68 +12,305 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="external/css/style.css">
+    <link rel="stylesheet" href="external/css/hero.css">
+    <link rel="stylesheet" href="external/css/navigation.css">
     
 
 </head>
 
 <body>
-    <header id="hd">
+    <header id="hd" class="site-header">
         <div class="wrap">
-            <nav>
+            <nav class="site-nav" aria-label="Main navigation">
                 <a class="logo" href="#top" aria-label="SkillFort home"><span class="logo-crop"><img
-                            src="external/images/skillfortpngR.png" alt=""></span></a>
-                <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false">☰</button>
+                            class="logo-art" src="external/images/skillfortpngR.png" alt=""><img
+                            class="logo-art-white" src="external/images/skillfortpngR.png" alt="" aria-hidden="true"></span></a>
+                <button class="burger" id="bg" type="button" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="lk"><span></span><span></span><span></span></button>
                 <div class="links" id="lk">
-                    <a href="#top">Home</a><a href="#why">About Us</a><a href="#programs">Programs</a><a
-                        href="#people">Placements</a><a href="#success-stories">Success Stories</a><a
-                        href="#campus">Contact</a>
-                    <a href="login.html">Login</a>
+                    <div class="nav-dropdown">
+                        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="home-menu"
+                            data-menu-toggle>Home <span class="nav-chevron" aria-hidden="true"></span></button>
+                        <div class="nav-panel home-panel" id="home-menu" hidden>
+                            <div class="nav-panel-column">
+                                <span class="nav-panel-label">Discover SkillFort</span>
+                                <a href="#why">About Us <span aria-hidden="true">↗</span></a>
+                                <a href="#campus">Contact Us <span aria-hidden="true">↗</span></a>
+                                <a href="#people">Placements <span aria-hidden="true">↗</span></a>
+                            </div>
+                            <div class="nav-panel-column">
+                                <span class="nav-panel-label">Explore more</span>
+                                <a href="#programs">Our Programs <span aria-hidden="true">↗</span></a>
+                                <a href="#lms">Our Products <span aria-hidden="true">↗</span></a>
+                            </div>
+                            <div class="nav-panel-feature">
+                                <span class="nav-panel-label">Learn. Build. Get placed.</span>
+                                <h3>A learning journey built around your next career move.</h3>
+                                <a href="#programs">Explore SkillFort <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav-dropdown">
+                        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="programs-menu"
+                            data-menu-toggle>Programs <span class="nav-chevron" aria-hidden="true"></span></button>
+                        <div class="nav-panel programs-panel" id="programs-menu" hidden>
+                            <div class="program-menu-heading">
+                                <span class="nav-panel-label">Find your next skill</span>
+                                <h3>Training programs for the role you want.</h3>
+                                <p>Explore all 18 available tracks, compare what you’ll learn, and enquire about joining a batch.</p>
+                                <a class="nav-panel-action" href="#programs">Explore all programs <span aria-hidden="true">↗</span></a>
+                            </div>
+                            <div class="program-menu-list">
+                                <span class="nav-panel-label">Popular learning paths</span>
+                                <a href="#programs">Software &amp; full stack development</a>
+                                <a href="#programs">Data analytics &amp; engineering</a>
+                                <a href="#programs">AI, cloud &amp; cyber security</a>
+                                <a href="#programs">Automation &amp; enterprise tools</a>
+                                <a href="#programs">Digital marketing</a>
+                            </div>
+                            <div class="nav-panel-feature program-menu-feature">
+                                <span class="nav-panel-label">Your first step</span>
+                                <h3>Get a personalized program recommendation.</h3>
+                                <p>Tell us what you’re aiming for. Our team will help you find a program and batch that fit.</p>
+                                <a href="#demo-dialog" data-demo-open data-enquiry-title="Start Your Learning Journey">Start your learning journey <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="nav-link" href="#success-stories">Success Stories</a>
+                    <div class="nav-dropdown">
+                        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="why-menu"
+                            data-menu-toggle>Why SkillFort <span class="nav-chevron" aria-hidden="true"></span></button>
+                        <div class="nav-panel why-panel" id="why-menu" hidden>
+                            <div class="nav-panel-column">
+                                <span class="nav-panel-label">Why learn with us</span>
+                                <a href="#why">Why SkillFort? <span aria-hidden="true">↗</span></a>
+                                <a href="#programs">Coding Programs <span aria-hidden="true">↗</span></a>
+                                <a href="#programs">Non-Coding Programs <span aria-hidden="true">↗</span></a>
+                                <a href="#programs">Digital Marketing <span aria-hidden="true">↗</span></a>
+                            </div>
+                            <div class="nav-panel-column">
+                                <span class="nav-panel-label">Career support</span>
+                                <a href="#people">Placement Assistance Only <span aria-hidden="true">↗</span></a>
+                                <a href="#why">Career Internship <span aria-hidden="true">↗</span></a>
+                                <a href="#demo-dialog" data-demo-open data-enquiry-title="Get a Career Advisor">Get a Career Advisor <span aria-hidden="true">↗</span></a>
+                            </div>
+                            <div class="nav-panel-feature">
+                                <span class="nav-panel-label">Support from day one</span>
+                                <h3>Practical learning, real projects, and career guidance.</h3>
+                                <a href="#why">See how it works <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="nav-link nav-login" href="login.html">Login</a>
                     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme"
                         aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span
                             class="theme-label">Dark</span></button>
-                    <a class="btn p" href="#demo-dialog" data-demo-open>Book a Free Demo</a>
+                    <a class="career-cta" href="#demo-dialog" data-demo-open data-enquiry-title="Get a Career Advisor">
+                        <span class="career-cta-icon" aria-hidden="true">↗</span>Get a Career Advisor
+                    </a>
                 </div>
             </nav>
         </div>
     </header>
 
     <main id="top">
-        <section class="hero"><canvas id="net" aria-hidden="true"></canvas>
-            <div class="wrap">
-                <div class="hero-copy">
-                    <span class="hero-badge"><i></i>Your upskilling partner</span>
-                    <h1>Land your dream job.<br><span>by learning from practitioners</span></h1>
-                    <p>Live classrooms, real projects, SkillFort LMS, and a placement cell across four campuses. Built
-                        for freshers and working professionals who want the offer - not another PDF syllabus.</p>
-                    <div class="cta"><a class="btn p" href="#programs">Start your transformation</a><a class="btn g"
-                            href="#success-stories">Watch success stories</a></div>
-                    <div class="hero-trust">
-                        <a class="hero-branch-link" href="#campus" aria-label="View our four branches"><b>4<span class="branch-icon" aria-hidden="true">🏢︎</span></b><small>Branches</small></a>
-                        <div><b>1,000+</b><small>Success stories</small></div>
-                        <div><b>4.8 ★</b><small>Google reviews</small></div>
-                        <div><b>100%</b><small>Placement rate</small></div>
-                    </div>
-                </div>
-                <div class="hero-stage" id="hero-stage" aria-hidden="true">
-                    <div class="hero-scene" id="hero-scene">
-                        <div class="hero-shadow"></div>
-                        <div class="hero-frame"></div>
-                        <div class="hero-mirror">
-                            <div class="hero-ring" id="hero-ring">
-                                <div><span><b id="hero-score">42</b><br><small>Interview-ready</small></span></div>
+                <!-- SkillFort hero: one pinned, scroll-controlled journey built with real photography + the official SkillFort logo.
+             Photos: Pexels (free licence) — stored locally in external/images/hero/. -->
+        <section class="sf-hero" id="hero" aria-labelledby="sf-final-title">
+            <div class="sf-hero__pin" id="sfHeroPin">
+                <div class="sf-hero__bg" aria-hidden="true"></div>
+
+                <!-- 1 · Five career journeys -->
+                <div class="sf-layer sf-layer--journeys" data-sf-layer="journeys">
+                    <span class="sf-blob sf-blob--a" aria-hidden="true"></span>
+                    <span class="sf-blob sf-blob--b" aria-hidden="true"></span>
+                    <div class="sf-people" id="sfPeople">
+                        <article class="sf-person sf-person--1" style="--r:-9deg">
+                            <div class="sf-person__card">
+                                <figure><img src="external/images/hero/persona-freshers.jpg" alt="A fresh graduate with a laptop, starting his first IT role" width="560" height="700" decoding="async"></figure>
+                                <span class="sf-person__tag"><i>01</i>Freshers</span>
                             </div>
-                            <div class="hero-bars"><span><i style="--w:92%"></i></span><span><i
-                                        style="--w:78%"></i></span><span><i style="--w:88%"></i></span></div>
+                        </article>
+                        <article class="sf-person sf-person--2" style="--r:-4deg">
+                            <div class="sf-person__card">
+                                <figure><img src="external/images/hero/persona-gap.jpg" alt="A woman returning to work, smiling at her laptop" width="560" height="700" decoding="async"></figure>
+                                <span class="sf-person__tag"><i>02</i>Career Gap</span>
+                            </div>
+                        </article>
+                        <article class="sf-person sf-person--3" style="--r:2deg">
+                            <div class="sf-person__card">
+                                <figure><img src="external/images/hero/persona-nonit.jpg" alt="A professional from a non-IT background learning on a laptop" width="560" height="700" decoding="async"></figure>
+                                <span class="sf-person__tag"><i>03</i>Non-IT to IT</span>
+                            </div>
+                        </article>
+                        <article class="sf-person sf-person--4" style="--r:5deg">
+                            <div class="sf-person__card">
+                                <figure><img src="external/images/hero/persona-salary.jpg" alt="A working professional aiming for a higher salary with a laptop" width="560" height="700" decoding="async"></figure>
+                                <span class="sf-person__tag"><i>04</i>Low → High Salary</span>
+                            </div>
+                        </article>
+                        <article class="sf-person sf-person--5" style="--r:10deg">
+                            <div class="sf-person__card">
+                                <figure><img src="external/images/hero/persona-domain.jpg" alt="A professional switching to a new technology domain with a laptop" width="560" height="700" decoding="async"></figure>
+                                <span class="sf-person__tag"><i>05</i>Domain Change</span>
+                            </div>
+                        </article>
+                    </div>
+                    <span class="sf-portal" id="sfPortal" aria-hidden="true"></span>
+                </div>
+
+                <!-- 2 · Enter Skillfort -->
+                <div class="sf-layer sf-layer--campus" data-sf-layer="campus">
+                    <figure class="sf-photo sf-photo--campus" aria-hidden="true"><img src="external/images/hero/campus.jpg" alt="" width="1800" height="1125" decoding="async"></figure>
+                    <div class="sf-shade sf-shade--campus" aria-hidden="true"></div>
+                    <div class="sf-streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                    <div class="sf-brand">
+                        <span class="sf-brand__halo" aria-hidden="true"></span>
+                        <img class="sf-brand__logo" src="external/images/hero/skillfort-logo-white.png" alt="SkillFort" width="819" height="144" decoding="async">
+                        <span class="sf-brand__line" aria-hidden="true"></span>
+                        <em>Your upskilling partner</em>
+                    </div>
+                </div>
+
+                <!-- 3 · Learning transformation -->
+                <div class="sf-layer sf-layer--learn" data-sf-layer="learn">
+                    <figure class="sf-photo sf-photo--lab" aria-hidden="true"><img src="external/images/hero/lab.jpg" alt="" width="1800" height="1125" decoding="async"></figure>
+                    <div class="sf-shade sf-shade--learn" aria-hidden="true"></div>
+                    <div class="sf-learn">
+                        <figure class="sf-inset sf-inset--team" aria-hidden="true">
+                            <img src="external/images/hero/team.jpg" alt="" width="1000" height="1200" decoding="async">
+                            <figcaption>Real-time projects · Peer learning</figcaption>
+                        </figure>
+                        <div class="sf-code" aria-hidden="true">
+                            <div class="sf-code__bar"><i></i><i></i><i></i><span>career.js — SkillFort Lab</span></div>
+                            <pre><span class="c">// From first line to first offer</span>
+<span class="k">const</span> you = <span class="f">learn</span>([<span class="s">'HTML'</span>, <span class="s">'CSS'</span>, <span class="s">'JavaScript'</span>]);
+<span class="k">await</span> you.<span class="f">build</span>(<span class="s">'real-time project'</span>);
+<span class="k">await</span> you.<span class="f">deploy</span>(<span class="s">'cloud'</span>);
+you.<span class="f">role</span> = <span class="s">'IT Professional'</span>;</pre>
                         </div>
-                        <div class="hero-orb hero-orb-one"></div>
-                        <div class="hero-orb hero-orb-two"></div>
-                        <div class="hero-card hero-card-one"><b>1,000+</b><small>Success stories</small></div>
-                        <div class="hero-card hero-card-two"><b>4.8 ★</b><small>Google reviews</small></div>
-                        <div class="hero-card hero-card-three"><em>✓</em>
-                            <div><b>Offer received</b><small>Just now</small></div>
+                    </div>
+                    <ul class="sf-skills" aria-label="Technologies you learn">
+                        <li style="--c:#ff7a45">HTML</li>
+                        <li style="--c:#3f9bff">CSS</li>
+                        <li style="--c:#ffd43b">JavaScript</li>
+                        <li style="--c:#4fa8ff">Python</li>
+                        <li style="--c:#ff8f4a">Java</li>
+                        <li style="--c:#61dafb">React</li>
+                        <li style="--c:#b48cff">SQL</li>
+                        <li style="--c:#ffb347">Data Analytics</li>
+                        <li style="--c:#5ee0ff">Cloud</li>
+                    </ul>
+                </div>
+
+                <!-- 4 · IT professional transformation -->
+                <div class="sf-layer sf-layer--office" data-sf-layer="office">
+                    <figure class="sf-photo sf-photo--office" aria-hidden="true"><img src="external/images/hero/office.jpg" alt="" width="1800" height="1125" decoding="async"></figure>
+                    <div class="sf-shade sf-shade--office" aria-hidden="true"></div>
+                    <img class="sf-office-logo" src="external/images/hero/skillfort-logo-white.png" alt="SkillFort" width="819" height="144" decoding="async">
+                    <div class="sf-roles" aria-label="Five journeys, five IT careers">
+                        <div class="sf-role">
+                            <img src="external/images/hero/persona-freshers.jpg" alt="" width="560" height="700" decoding="async">
+                            <span><small>Freshers</small><b>Software Engineer</b></span>
+                        </div>
+                        <div class="sf-role">
+                            <img src="external/images/hero/persona-gap.jpg" alt="" width="560" height="700" decoding="async">
+                            <span><small>Career Gap</small><b>Full Stack Developer</b></span>
+                        </div>
+                        <div class="sf-role">
+                            <img src="external/images/hero/persona-nonit.jpg" alt="" width="560" height="700" decoding="async">
+                            <span><small>Non-IT to IT</small><b>Data Analyst</b></span>
+                        </div>
+                        <div class="sf-role">
+                            <img src="external/images/hero/persona-salary.jpg" alt="" width="560" height="700" decoding="async">
+                            <span><small>Low → High Salary</small><b>Cloud Engineer</b></span>
+                        </div>
+                        <div class="sf-role">
+                            <img src="external/images/hero/persona-domain.jpg" alt="" width="560" height="700" decoding="async">
+                            <span><small>Domain Change</small><b>Java Developer</b></span>
                         </div>
                     </div>
                 </div>
+
+                <!-- 5 · Final composition -->
+                <div class="sf-layer sf-layer--final" data-sf-layer="final">
+                    <div class="sf-final-bg" aria-hidden="true"></div>
+                    <div class="sf-final-visual">
+                        <span class="sf-final-visual__ring" aria-hidden="true"></span>
+                        <figure class="sf-final-photo">
+                            <img src="external/images/hero/office-team.jpg" alt="Confident young IT professionals building their careers" width="1000" height="1200" decoding="async">
+                        </figure>
+                        <figure class="sf-final-photo sf-final-photo--mini" aria-hidden="true">
+                            <img src="external/images/hero/celebrate.jpg" alt="" width="1000" height="750" decoding="async">
+                        </figure>
+                        <div class="sf-final-logo"><img src="external/images/hero/skillfort-logo-white.png" alt="SkillFort" width="819" height="144" decoding="async"></div>
+                        <span class="sf-final-badge"><b>1,000+</b><small>Placements</small></span>
+                    </div>
+                </div>
+
+                <!-- Copy overlays -->
+                <div class="sf-ui">
+                    <div class="sf-copy sf-copy--intro" data-sf-copy="intro">
+                        <span class="sf-kicker"><i></i>5 career journeys · 1 destination</span>
+                        <h2 class="sf-h">Every journey<br><span class="sf-grad">starts somewhere.</span></h2>
+                        <p>Freshers, career gaps, non-IT backgrounds, low salaries and domain switches. Scroll to follow five journeys into SkillFort.</p>
+                    </div>
+
+                    <div class="sf-copy sf-copy--campus" data-sf-copy="campus">
+                        <h2 class="sf-h sf-h--display">Your career. Your future.<br><span class="sf-grad">Your SkillFort.</span></h2>
+                    </div>
+
+                    <div class="sf-copy sf-copy--learn" data-sf-copy="learn">
+                        <span class="sf-kicker"><i></i>Inside the SkillFort learning environment</span>
+                        <h2 class="sf-h sf-h--display">Learn today.<br><span class="sf-grad">Lead tomorrow.</span></h2>
+                        <p>Live classes · Real-time projects · 1:1 mentorship</p>
+                    </div>
+
+                    <div class="sf-copy sf-copy--office" data-sf-copy="office">
+                        <span class="sf-kicker"><i></i>The SkillFort transformation</span>
+                        <h2 class="sf-h">From learners to<br><span class="sf-grad">IT professionals.</span></h2>
+                    </div>
+
+                    <div class="sf-copy sf-copy--final" data-sf-copy="final">
+                        <div class="sf-final-copy" id="sfFinalCopy">
+                            <span class="sf-kicker"><i></i>SkillFort · Your upskilling partner</span>
+                            <h1 class="sf-h sf-h--final" id="sf-final-title">Your journey to becoming an <span class="sf-grad">IT professional</span> starts here.</h1>
+                            <p>Learn industry-relevant skills, gain practical experience and transform your career with SkillFort.</p>
+                            <div class="sf-actions">
+                                <a class="sf-btn sf-btn--primary" href="#demo-dialog" data-demo-open>Book a Free Demo <span aria-hidden="true">↗</span></a>
+                                <a class="sf-btn sf-btn--ghost" href="#programs">Explore Programs <span aria-hidden="true">↓</span></a>
+                            </div>
+                            <ul class="sf-stats" aria-label="SkillFort results">
+                                <li><b>1,000+</b><small>Placements</small></li>
+                                <li><b>200+</b><small>Current learners</small></li>
+                                <li><b>4</b><small>Branches</small></li>
+                                <li><b>4.8 ★</b><small>Google rating</small></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sf-tech" id="sfTech" aria-hidden="true">
+                    <div class="sf-tech__track">
+                        <div class="sf-tech__group">
+                            <span class="sf-tech__item"><i style="--c:#ff7a45"></i>HTML</span><span class="sf-tech__item"><i style="--c:#3f9bff"></i>CSS</span><span class="sf-tech__item"><i style="--c:#ffd43b"></i>JavaScript</span><span class="sf-tech__item"><i style="--c:#4fa8ff"></i>Python</span><span class="sf-tech__item"><i style="--c:#ff8f4a"></i>Java</span><span class="sf-tech__item"><i style="--c:#61dafb"></i>React</span><span class="sf-tech__item"><i style="--c:#b48cff"></i>SQL</span><span class="sf-tech__item"><i style="--c:#ffb347"></i>Data Analytics</span><span class="sf-tech__item"><i style="--c:#5ee0ff"></i>Cloud</span><span class="sf-tech__item"><i style="--c:#7cc4ff"></i>DevOps</span><span class="sf-tech__item"><i style="--c:#9ee493"></i>Node.js</span><span class="sf-tech__item"><i style="--c:#ff8fb3"></i>AI &amp; ML</span>
+                        </div>
+                        <div class="sf-tech__group">
+                            <span class="sf-tech__item"><i style="--c:#ff7a45"></i>HTML</span><span class="sf-tech__item"><i style="--c:#3f9bff"></i>CSS</span><span class="sf-tech__item"><i style="--c:#ffd43b"></i>JavaScript</span><span class="sf-tech__item"><i style="--c:#4fa8ff"></i>Python</span><span class="sf-tech__item"><i style="--c:#ff8f4a"></i>Java</span><span class="sf-tech__item"><i style="--c:#61dafb"></i>React</span><span class="sf-tech__item"><i style="--c:#b48cff"></i>SQL</span><span class="sf-tech__item"><i style="--c:#ffb347"></i>Data Analytics</span><span class="sf-tech__item"><i style="--c:#5ee0ff"></i>Cloud</span><span class="sf-tech__item"><i style="--c:#7cc4ff"></i>DevOps</span><span class="sf-tech__item"><i style="--c:#9ee493"></i>Node.js</span><span class="sf-tech__item"><i style="--c:#ff8fb3"></i>AI &amp; ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sf-cue" id="sfCue" aria-hidden="true"><i></i><span>Scroll to follow the journey</span></div>
+                <div class="sf-progress" aria-hidden="true"><i id="sfProgressBar"></i></div>
+
+                <nav class="sf-rail" id="sfRail" aria-label="Banner journey progress">
+                    <button type="button" class="sf-rail__btn is-active" data-sf-go="0"><span>Journeys</span><i></i></button>
+                    <button type="button" class="sf-rail__btn" data-sf-go="0.34"><span>SkillFort</span><i></i></button>
+                    <button type="button" class="sf-rail__btn" data-sf-go="0.62"><span>Learn</span><i></i></button>
+                    <button type="button" class="sf-rail__btn" data-sf-go="0.83"><span>Transform</span><i></i></button>
+                    <button type="button" class="sf-rail__btn" data-sf-go="1"><span>Lead</span><i></i></button>
+                </nav>
             </div>
         </section>
 
@@ -196,7 +433,7 @@
             </div>
         </section>
 
-        <section class="dark">
+        <section class="dark" id="lms">
             <div class="wrap" style="text-align:center">
                 <div class="eyebrow">Learning Experience</div>
                 <h2>Everything You Need to Become Job Ready.</h2>
@@ -383,7 +620,7 @@
 
     <dialog class="demo-dialog" id="demo-dialog" aria-labelledby="demo-dialog-title">
         <div class="demo-dialog-heading">
-            <h2 id="demo-dialog-title">Book a free demo</h2>
+            <h2 id="demo-dialog-title">Start your learning journey</h2>
             <button class="demo-dialog-close" type="button" aria-label="Close demo enquiry">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
             </button>
@@ -400,6 +637,31 @@
             <label class="demo-field">
                 Email
                 <input name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+            </label>
+            <label class="demo-field">
+                Program you're interested in
+                <select name="program" required>
+                    <option value="" selected disabled>Choose a program or ask for guidance</option>
+                    <option>Python Full Stack</option>
+                    <option>Java Full Stack</option>
+                    <option>Data Engineering</option>
+                    <option>Data Analytics</option>
+                    <option>Data Science</option>
+                    <option>AI / ML</option>
+                    <option>Generative AI</option>
+                    <option>Agentic AI</option>
+                    <option>Snowflake</option>
+                    <option>DevOps / AWS</option>
+                    <option>Cyber Security</option>
+                    <option>MERN / MEAN Stack</option>
+                    <option>Oracle SQL &amp; PL/SQL</option>
+                    <option>RPA</option>
+                    <option>Playwright + Gen AI</option>
+                    <option>SAP</option>
+                    <option>.NET / PHP</option>
+                    <option>Digital Marketing</option>
+                    <option>I'm not sure yet — please advise me</option>
+                </select>
             </label>
             <label class="demo-field">
                 Year of pass-out
@@ -449,31 +711,80 @@
                 City
                 <input name="city" type="text" autocomplete="address-level2" placeholder="Your city" required>
             </label>
-            <button class="demo-submit" type="submit">Submit enquiry <span aria-hidden="true">↗</span></button>
-            <p class="demo-form-note">You'll send this enquiry by email.</p>
+            <button class="demo-submit" type="submit">Submit enquiry &amp; unlock 10% off <span aria-hidden="true">↗</span></button>
+            <p class="demo-form-note">Your email app will open with your enquiry. Registration unlocks after submitting this form.</p>
         </form>
+        <div class="enquiry-success" id="enquiry-success" role="status" aria-live="polite" hidden>
+            <span class="enquiry-success-badge">A little head start</span>
+            <h3>Your learning journey starts here.</h3>
+            <p>Your enquiry is ready. New registrations can claim an exclusive <strong>10% discount</strong>.</p>
+            <p class="enquiry-email-note">If your email app opened, send the prepared message so our team can follow up.</p>
+            <a class="demo-submit enquiry-register-link" href="register.html">Continue to account registration <span aria-hidden="true">→</span></a>
+        </div>
     </dialog>
 
     <script>
         const $ = s => document.querySelector(s), rm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-        const hd = $('#hd'); addEventListener('scroll', () => hd.classList.toggle('s', scrollY > 40), { passive: true });
+        const hd = $('#hd'), hero = $('#hero');
+        function setHeaderScrolled(scrolled) {
+            hd.classList.toggle('s', scrolled);
+        }
+        if (hero && 'IntersectionObserver' in window) {
+            const headerObserver = new IntersectionObserver(entries => {
+                const entry = entries[0];
+                setHeaderScrolled(!entry.isIntersecting && entry.boundingClientRect.bottom <= 0);
+            }, { threshold: 0 });
+            headerObserver.observe(hero);
+        } else {
+            const updateHeader = () => setHeaderScrolled(hero ? hero.getBoundingClientRect().bottom <= 0 : scrollY > 40);
+            addEventListener('scroll', updateHeader, { passive: true });
+            updateHeader();
+        }
         const bg = $('#bg'), lk = $('#lk');
+        const menuToggles = Array.from(document.querySelectorAll('[data-menu-toggle]'));
+        function closeDropdowns(except) {
+            menuToggles.forEach(button => {
+                if (button === except) return;
+                button.setAttribute('aria-expanded', 'false');
+                const panel = document.getElementById(button.getAttribute('aria-controls'));
+                panel.hidden = true;
+                button.closest('.nav-dropdown').classList.remove('is-open');
+            });
+        }
         function closeMenu() {
             lk.classList.remove('o');
             hd.classList.remove('menu-open');
+            closeDropdowns();
             bg.setAttribute('aria-expanded', 'false');
             bg.setAttribute('aria-label', 'Open menu');
-            bg.textContent = '☰';
         }
         bg.onclick = () => {
             const open = lk.classList.toggle('o');
             hd.classList.toggle('menu-open', open);
             bg.setAttribute('aria-expanded', open);
             bg.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-            bg.textContent = open ? '✕' : '☰';
         };
-        lk.onclick = e => { if (e.target.closest('a')) closeMenu() };
-        addEventListener('keydown', e => { if (e.key === 'Escape' && lk.classList.contains('o')) { closeMenu(); bg.focus() } });
+        menuToggles.forEach(button => button.addEventListener('click', () => {
+            const open = button.getAttribute('aria-expanded') !== 'true';
+            closeDropdowns(button);
+            button.setAttribute('aria-expanded', String(open));
+            button.closest('.nav-dropdown').classList.toggle('is-open', open);
+            document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+        }));
+        lk.addEventListener('click', event => {
+            if (event.target.closest('a')) closeMenu();
+        });
+        document.addEventListener('pointerdown', event => {
+            if (!lk.contains(event.target)) {
+                closeDropdowns();
+                if (lk.classList.contains('o') && !hd.contains(event.target)) closeMenu();
+            }
+        });
+        addEventListener('keydown', e => {
+            if (e.key === 'Escape' && lk.classList.contains('o')) { closeMenu(); bg.focus(); return; }
+            if (e.key === 'Escape') closeDropdowns();
+        });
+        hd.querySelector('.logo').addEventListener('click', closeMenu);
         const quickContact = $('#quick-contact'), quickContactToggle = $('#quick-contact-toggle');
         const quickContactOptions = $('#quick-contact-options');
         function setQuickContactOpen(open) {
@@ -525,6 +836,7 @@
         colorScheme.addEventListener('change', () => { if (!root.dataset.theme) updateThemeToggle() });
         updateThemeToggle();
         const demoDialog = $('#demo-dialog'), demoForm = $('#demo-form'), demoYear = $('#demo-passout');
+        const demoTitle = $('#demo-dialog-title'), enquirySuccess = $('#enquiry-success');
         const currentYear = new Date().getFullYear();
         for (let year = currentYear; year >= currentYear - 15; year--) {
             const option = document.createElement('option');
@@ -536,12 +848,14 @@
         function showDemoDialog() {
             if (!demoDialog.open) demoDialog.showModal();
         }
-        document.querySelectorAll('[data-demo-open]').forEach(link => {
-            link.addEventListener('click', event => {
-                event.preventDefault();
-                setQuickContactOpen(false);
-                showDemoDialog();
-            });
+        document.addEventListener('click', event => {
+            const link = event.target.closest('[data-demo-open]');
+            if (!link) return;
+            event.preventDefault();
+            setQuickContactOpen(false);
+            demoTitle.textContent = link.dataset.enquiryTitle || 'Start your learning journey';
+            demoForm.elements.program.value = link.dataset.programName || '';
+            showDemoDialog();
         });
         demoDialog.querySelector('.demo-dialog-close').addEventListener('click', () => demoDialog.close());
         demoDialog.addEventListener('click', event => {
@@ -558,14 +872,28 @@
                 `Name: ${details.get('name')}`,
                 `Mobile number: ${details.get('mobile')}`,
                 `Email: ${details.get('email')}`,
+                `Program: ${details.get('program')}`,
                 `Year of pass-out: ${details.get('passOutYear')}`,
                 `UG / PG: ${details.get('studyLevel')}`,
                 `Degree: ${details.get('degree')}`,
                 `Stream: ${details.get('stream') || 'Not provided'}`,
                 `City: ${details.get('city')}`
             ].join('\n');
-            window.location.href = `mailto:info@skillfortinstitute.com?subject=${encodeURIComponent('Free demo enquiry')}&body=${encodeURIComponent(body)}`;
+            try {
+                localStorage.setItem('skillfort-enquiry-complete', new Date().toISOString());
+            } catch (error) {
+                console.error('Could not unlock account registration because browser storage is unavailable.', error);
+                demoForm.querySelector('.demo-form-note').textContent = 'Registration could not be unlocked in this browser. Please enable site storage and submit again.';
+                return;
+            }
+            demoForm.hidden = true;
+            enquirySuccess.hidden = false;
+            window.location.href = `mailto:info@skillfortinstitute.com?subject=${encodeURIComponent('SkillFort learning enquiry')}&body=${encodeURIComponent(body)}`;
         });
+        if (new URLSearchParams(location.search).has('enquiry')) {
+            demoTitle.textContent = 'Start your learning journey';
+            showDemoDialog();
+        }
         // courses
         const courseImage = id => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=75`;
         const C = [
@@ -604,7 +932,7 @@
                     <div class="program-skills">${c.skills.map(skill => `<span>${skill}</span>`).join('')}</div>
                     <div class="program-card-footer">
                         <small>Classroom + LMS</small>
-                        <a href="#programs" rel="noopener">View program <span aria-hidden="true">→</span></a>
+                        <a href="#demo-dialog" data-demo-open data-program-name="${c.title}" data-enquiry-title="Enquire about ${c.title}">Enquire to enroll <span aria-hidden="true">→</span></a>
                     </div>
                 </div>
             </article>`).join('');
@@ -846,31 +1174,11 @@
         function count(b) { const n = +b.dataset.n, d = +b.dataset.d || 0, s = b.dataset.s || '', t0 = performance.now(); (function f(t) { const p = rm ? 1 : Math.min((t - t0) / 1500, 1); b.textContent = (n * (1 - Math.pow(1 - p, 3))).toFixed(d) + s; if (p < 1) requestAnimationFrame(f) })(t0) }
         // parallax
         if (!rm) { const lp = $('#lp'); addEventListener('pointermove', e => { const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5; lp.style.transform = `rotateX(${14 - y * 8}deg) rotateY(${-12 + x * 10}deg)` }, { passive: true }) }
-        // hero score and 3D tilt
-        (function () {
-            const stage = $('#hero-stage'), scene = $('#hero-scene'), ring = $('#hero-ring'), score = $('#hero-score');
-            const target = 94; let start = null, time = 0, idle = true;
-            function tilt(x, y) { const r = stage.getBoundingClientRect(), px = (x - r.left) / r.width - .5, py = (y - r.top) / r.height - .5; scene.style.setProperty('--hero-ry', `${px * 30}deg`); scene.style.setProperty('--hero-rx', `${-py * 22}deg`) }
-            stage.addEventListener('pointerenter', () => { idle = false });
-            stage.addEventListener('pointermove', e => tilt(e.clientX, e.clientY));
-            stage.addEventListener('pointerleave', () => { idle = true });
-            function animate(ts) {
-                if (!start) start = ts;
-                const progress = rm ? 1 : Math.min((ts - start) / 2200, 1), eased = 1 - Math.pow(1 - progress, 3), value = Math.round(42 + (target - 42) * eased);
-                score.textContent = value; ring.style.setProperty('--value', value);
-                if (!rm && idle) { time += .012; scene.style.setProperty('--hero-ry', `${-12 + Math.sin(time) * 14}deg`); scene.style.setProperty('--hero-rx', `${5 + Math.cos(time * .8) * 4}deg`) }
-                if (progress < 1 || !rm) requestAnimationFrame(animate);
-            }
-            requestAnimationFrame(animate);
-        })();
-        // particle network
-        (function () {
-            const cv = $('#net'), g = cv.getContext('2d'); let W, H, P = []; const lowp = innerWidth < 700;
-            function rs() { W = cv.width = cv.offsetWidth; H = cv.height = cv.offsetHeight; P = Array.from({ length: lowp ? 22 : 55 }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .4, vy: (Math.random() - .5) * .4 })) }
-            rs(); addEventListener('resize', rs);
-            function f() { g.clearRect(0, 0, W, H); P.forEach((p, i) => { if (!rm) { p.x = (p.x + p.vx + W) % W; p.y = (p.y + p.vy + H) % H } g.fillStyle = 'rgba(255,154,0,.55)'; g.beginPath(); g.arc(p.x, p.y, 1.8, 0, 7); g.fill(); for (let j = i + 1; j < P.length; j++) { const q = P[j], d = Math.hypot(p.x - q.x, p.y - q.y); if (d < 120) { g.strokeStyle = `rgba(255,154,0,${.2 * (1 - d / 120)})`; g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(q.x, q.y); g.stroke() } } }); if (!rm) requestAnimationFrame(f) } f()
-        })();
     </script>
+        <!-- Hero scroll experience: GSAP + ScrollTrigger (local vendor files) -->
+    <script src="external/vendor/gsap.min.js"></script>
+    <script src="external/vendor/ScrollTrigger.min.js"></script>
+    <script src="external/js/hero.js"></script>
 </body>
 
 </html>

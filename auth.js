@@ -1,3 +1,24 @@
+const registerForm = document.querySelector('[data-auth-form="register"]');
+if (registerForm) {
+    const registrationGate = document.querySelector('[data-registration-gate]');
+    const registrationOffer = document.querySelector('[data-registration-offer]');
+    let registrationUnlocked = false;
+    try {
+        registrationUnlocked = Boolean(localStorage.getItem('skillfort-enquiry-complete'));
+    } catch (error) {
+        console.error('Could not check the enquiry required for account registration.', error);
+    }
+
+    if (registrationUnlocked) {
+        registrationOffer.hidden = false;
+    } else {
+        registrationGate.hidden = false;
+        registerForm.querySelectorAll('input, button').forEach(control => { control.disabled = true; });
+        const googleButton = document.querySelector('[data-google-signin]');
+        if (googleButton) googleButton.disabled = true;
+    }
+}
+
 document.querySelectorAll('[data-password-toggle]').forEach(button => {
     button.addEventListener('click', () => {
         const input = button.parentElement.querySelector('input');

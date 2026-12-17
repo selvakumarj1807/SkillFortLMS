@@ -212,6 +212,51 @@ body.auth-page {
     font-size: .9rem
 }
 
+.auth-registration-offer {
+    display: grid;
+    gap: 3px;
+    margin: -7px 0 18px;
+    padding: 13px 15px;
+    border: 1px solid rgba(255, 154, 0, .28);
+    border-radius: 14px;
+    background: linear-gradient(110deg, rgba(255, 154, 0, .12), rgba(255, 106, 0, .06));
+    color: var(--auth-ink);
+    font-size: .84rem
+}
+
+.auth-registration-offer strong {
+    color: var(--auth-deep-orange);
+    font-size: .92rem
+}
+
+.auth-registration-offer[hidden],
+.auth-register-gate[hidden] {
+    display: none
+}
+
+.auth-register-gate {
+    margin: -6px 0 18px;
+    padding: 14px 15px;
+    border: 1px solid rgba(255, 154, 0, .25);
+    border-radius: 14px;
+    background: rgba(255, 154, 0, .08);
+    color: var(--auth-ink);
+    font-size: .84rem
+}
+
+.auth-register-gate a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    color: var(--auth-deep-orange);
+    font-weight: 800
+}
+
+.auth-register-gate a:hover {
+    text-decoration: underline
+}
+
 .auth-google {
     display: flex;
     width: 100%;
